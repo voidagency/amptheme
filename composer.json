@@ -6,5 +6,8 @@
   "homepage": "https://www.drupal.org/project/amptheme",
   "require": {
     "drupal/core": "^10.3 || ^11"
+  },
+  "replace": {
+    "drupal/amptheme": "self.version"
   }
 }
